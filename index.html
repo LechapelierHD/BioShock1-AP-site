@@ -10,14 +10,14 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=Unbounded:wght@500;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
-            --ink: #e6f4f4;
-            --ink-soft: #8fadb0;
-            --foam: #e6f4f4;
-            --sea: #3ec7c9;
-            --sea-deep: #2aa8ab;
-            --matrix: #3ec7c9;
-            --matrix-dim: #1f7f82;
-            --line: rgba(62, 199, 201, 0.28);
+            --ink: #f0e6d2;
+            --ink-soft: #b8a88a;
+            --foam: #f5ecd8;
+            --sea: #c9a84c;
+            --sea-deep: #d4af37;
+            --matrix: #c9a84c;
+            --matrix-dim: #a8842f;
+            --line: rgba(201, 168, 76, 0.28);
             --ease: cubic-bezier(0.22, 1, 0.36, 1);
         }
 
@@ -28,7 +28,7 @@
             margin: 0;
             color: var(--ink);
             font-family: "DM Sans", sans-serif;
-            background: #0b1218;
+            background: #071018;
             line-height: 1.5;
         }
 
@@ -39,7 +39,7 @@
             top: 0;
             z-index: 20;
             backdrop-filter: blur(10px);
-            background: rgba(11, 18, 24, 0.92);
+            background: rgba(7, 16, 24, 0.94);
             border-bottom: 1px solid var(--line);
         }
 
@@ -110,20 +110,21 @@
             inset: 0;
             z-index: -1;
             background:
-                radial-gradient(ellipse 55% 45% at 50% 38%, rgba(62, 199, 201, 0.18), transparent 62%),
-                radial-gradient(ellipse 40% 30% at 18% 74%, rgba(18, 70, 78, 0.35), transparent 58%),
-                linear-gradient(165deg, #070d12 0%, #0b1218 42%, #102028 100%);
+                radial-gradient(ellipse 55% 45% at 50% 38%, rgba(201, 168, 76, 0.16), transparent 62%),
+                radial-gradient(ellipse 40% 30% at 18% 74%, rgba(20, 70, 90, 0.4), transparent 58%),
+                radial-gradient(ellipse 35% 28% at 82% 22%, rgba(40, 110, 120, 0.22), transparent 55%),
+                linear-gradient(165deg, #040a10 0%, #071018 38%, #0c2430 72%, #0a1a22 100%);
         }
 
         .mw-sky {
             position: absolute;
             inset: 0;
             background-image:
-                radial-gradient(1.5px 1.5px at 12% 18%, rgba(230, 244, 244, 0.45), transparent),
-                radial-gradient(1.5px 1.5px at 28% 42%, rgba(62, 199, 201, 0.55), transparent),
-                radial-gradient(1px 1px at 63% 28%, rgba(62, 199, 201, 0.35), transparent),
-                radial-gradient(1px 1px at 78% 55%, rgba(230, 244, 244, 0.28), transparent),
-                radial-gradient(1.5px 1.5px at 88% 16%, rgba(62, 199, 201, 0.4), transparent);
+                radial-gradient(1.5px 1.5px at 12% 18%, rgba(240, 230, 210, 0.45), transparent),
+                radial-gradient(1.5px 1.5px at 28% 42%, rgba(201, 168, 76, 0.55), transparent),
+                radial-gradient(1px 1px at 63% 28%, rgba(120, 190, 200, 0.35), transparent),
+                radial-gradient(1px 1px at 78% 55%, rgba(240, 230, 210, 0.28), transparent),
+                radial-gradient(1.5px 1.5px at 88% 16%, rgba(201, 168, 76, 0.4), transparent);
             opacity: 0.85;
             animation: star-twinkle 6s ease-in-out infinite alternate;
         }
@@ -247,27 +248,27 @@
         .cta a:hover, a.btn:hover { transform: translateY(-2px); }
 
         .cta .community, a.btn.community {
-            border: 1px solid rgba(127, 231, 228, 0.4);
-            background: rgba(10, 22, 28, 0.72);
-            color: #e8fffb;
+            border: 1px solid rgba(201, 168, 76, 0.45);
+            background: rgba(10, 20, 28, 0.78);
+            color: #f5ecd8;
         }
         .cta .community:hover, a.btn.community:hover {
-            background: rgba(18, 56, 64, 0.9);
-            border-color: rgba(127, 231, 228, 0.75);
+            background: rgba(28, 40, 28, 0.92);
+            border-color: rgba(212, 175, 55, 0.85);
         }
 
         a.btn.primary {
             background: var(--matrix);
-            color: #071216;
+            color: #1a1408;
             border: none;
         }
-        a.btn.primary:hover { background: #63dbdd; }
+        a.btn.primary:hover { background: #ddc06a; }
         a.btn.ghost {
-            border: 1px solid rgba(62, 199, 201, 0.45);
+            border: 1px solid rgba(201, 168, 76, 0.45);
             background: transparent;
             color: var(--foam);
         }
-        a.btn.ghost:hover { border-color: var(--matrix-dim); }
+        a.btn.ghost:hover { border-color: var(--sea-deep); }
         a.btn.disabled { pointer-events: none; opacity: 0.45; transform: none; }
 
         .discord-icon {
@@ -294,7 +295,7 @@
         }
 
         .card {
-            background: #121a22;
+            background: #101a24;
             border: 1px solid var(--line);
             border-radius: 8px;
             padding: 1.15rem 1.25rem;
@@ -367,9 +368,9 @@
         <svg class="mw-map" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice">
             <defs>
                 <linearGradient id="linkGrad" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#3ec7c9" stop-opacity="0.15"/>
-                    <stop offset="50%" stop-color="#3ec7c9" stop-opacity="0.55"/>
-                    <stop offset="100%" stop-color="#3ec7c9" stop-opacity="0.15"/>
+                    <stop offset="0%" stop-color="#c9a84c" stop-opacity="0.15"/>
+                    <stop offset="50%" stop-color="#d4af37" stop-opacity="0.55"/>
+                    <stop offset="100%" stop-color="#c9a84c" stop-opacity="0.15"/>
                 </linearGradient>
             </defs>
             <g class="mw-links" fill="none" stroke="url(#linkGrad)" stroke-width="1.5" stroke-dasharray="6 10">
@@ -378,18 +379,18 @@
                 <path d="M320 520 C480 560, 620 480, 760 520"/>
             </g>
             <g class="mw-islands" fill="none">
-                <ellipse cx="220" cy="420" rx="78" ry="34" fill="#121a22" stroke="#1f7f82" stroke-width="1.5" opacity="0.9"/>
-                <ellipse cx="560" cy="320" rx="96" ry="42" fill="#152028" stroke="#3ec7c9" stroke-width="1.8" opacity="0.95"/>
-                <ellipse cx="940" cy="300" rx="70" ry="30" fill="#121a22" stroke="#2aa8ab" stroke-width="1.5" opacity="0.9"/>
-                <ellipse cx="760" cy="520" rx="84" ry="36" fill="#152028" stroke="#1f7f82" stroke-width="1.5" opacity="0.9"/>
+                <ellipse cx="220" cy="420" rx="78" ry="34" fill="#101a24" stroke="#a8842f" stroke-width="1.5" opacity="0.9"/>
+                <ellipse cx="560" cy="320" rx="96" ry="42" fill="#142230" stroke="#c9a84c" stroke-width="1.8" opacity="0.95"/>
+                <ellipse cx="940" cy="300" rx="70" ry="30" fill="#101a24" stroke="#8a9e7a" stroke-width="1.5" opacity="0.9"/>
+                <ellipse cx="760" cy="520" rx="84" ry="36" fill="#142230" stroke="#a8842f" stroke-width="1.5" opacity="0.9"/>
             </g>
-            <g class="mw-portals" fill="none" stroke="#3ec7c9" stroke-width="2">
+            <g class="mw-portals" fill="none" stroke="#c9a84c" stroke-width="2">
                 <circle cx="560" cy="320" r="58" opacity="0.35"/>
                 <circle cx="560" cy="320" r="72" opacity="0.18"/>
                 <circle cx="940" cy="300" r="42" opacity="0.28"/>
                 <circle cx="220" cy="420" r="48" opacity="0.22"/>
             </g>
-            <g class="mw-nodes" fill="#3ec7c9">
+            <g class="mw-nodes" fill="#d4af37">
                 <circle cx="220" cy="420" r="4"/>
                 <circle cx="560" cy="320" r="5"/>
                 <circle cx="940" cy="300" r="4"/>
