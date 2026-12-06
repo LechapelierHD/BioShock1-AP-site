@@ -448,7 +448,7 @@
                 <p data-i18n="patch_desc"></p>
                 <p class="hint" id="patchVersionHint"></p>
             </div>
-            <a class="btn ghost" id="patchDownloadBtn" href="#" target="_blank" rel="noopener noreferrer" data-i18n="btn_github"></a>
+            <a class="btn ghost" id="patchDownloadBtn" href="#" target="_blank" rel="noopener noreferrer" data-i18n="btn_download"></a>
         </div>
     </section>
 
@@ -513,10 +513,10 @@
 
     const CLIENT_DOWNLOAD_URL = "https://github.com/LechapelierHD/BioShock-1-Remastered/releases/download/1.0.0/BS1_AP_1.0.0_client.zip";
     const CLIENT_VERSION = "1.0.0";
-    const SOURCE_DOWNLOAD_URL = "";
-    const SOURCE_VERSION = "";
-    const PATCH_DOWNLOAD_URL = "";
-    const PATCH_VERSION = "";
+    const SOURCE_DOWNLOAD_URL = "https://github.com/LechapelierHD/BioShock-1-Remastered/releases/download/1.0.0/BS1_AP_1.0.0_source.zip";
+    const SOURCE_VERSION = "1.0.0";
+    const PATCH_DOWNLOAD_URL = "https://github.com/LechapelierHD/BioShock-1-Remastered/releases/download/1.0.0/BS1_AP_1.0.0_patch.zip";
+    const PATCH_VERSION = "1.0.0";
     const DISCORD_URL = "https://lechapelierhd.github.io/synthetic-shores/";
 
     const heroLogo = $("heroLogo");
@@ -534,19 +534,19 @@
             tagline: "Guide rapide pour le client BioShock 1 Archipelago.",
             h_download: "Télécharger le client",
             client_desc: "Client WPF + dinput8.dll + apworld pour BioShock Remastered.",
-            hint_paste: "Coming soon",
+            hint_paste: "Client non configuré pour le moment.",
             hint_ready: "Clique sur Télécharger pour obtenir le client.",
             hint_version: "Version {v}",
             btn_download: "Télécharger",
-            btn_github: "Coming soon",
+            btn_github: "GitHub",
             h_source: "Code source",
-            source_desc: "Client C#, pont dinput8 (bs1live) et apworld Python — dépôt GitHub.",
-            hint_source_paste: "Coming soon",
-            hint_source_ready: "Coming soon",
+            source_desc: "Client C#, pont dinput8 (bs1live) et apworld Python — zip séparé du client.",
+            hint_source_paste: "Source non configurée.",
+            hint_source_ready: "Le code du projet est sur GitHub.",
             h_patch: "Mise à jour (patch)",
             patch_desc: "Install déjà en place : dépose le zip dans le dossier Patchs du client, ou utilise l’onglet Mises à jour.",
-            hint_patch_paste: "Coming soon",
-            hint_patch_ready: "Coming soon",
+            hint_patch_paste: "Patch non configuré.",
+            hint_patch_ready: "Patch 1.0.0 prêt.",
             h_install: "1. Installation",
             install_p: "Installe <strong>BioShock Remastered</strong> (Steam), télécharge le <strong>client</strong>, lance <code>BioShock AP.exe</code>, puis clique <strong>Mettre à jour le mod</strong>.",
             install_hint: "Le client copie dinput8.dll à côté de BioshockHD.exe (Build\\Final). Copie aussi bioshock.apworld dans custom_worlds d’Archipelago.",
@@ -571,19 +571,19 @@
             tagline: "Quick guide for the BioShock 1 Archipelago client.",
             h_download: "Download the client",
             client_desc: "WPF client + dinput8.dll + apworld for BioShock Remastered.",
-            hint_paste: "Coming soon",
+            hint_paste: "Client not configured yet.",
             hint_ready: "Click Download to get the client.",
             hint_version: "Version {v}",
             btn_download: "Download",
-            btn_github: "Coming soon",
+            btn_github: "GitHub",
             h_source: "Source code",
-            source_desc: "C# client, dinput8 bridge (bs1live), and Python apworld — GitHub repository.",
-            hint_source_paste: "Coming soon",
-            hint_source_ready: "Coming soon",
+            source_desc: "C# client, dinput8 bridge (bs1live), and Python apworld — separate from the client zip.",
+            hint_source_paste: "Source not configured.",
+            hint_source_ready: "The project source is on GitHub.",
             h_patch: "Update (patch)",
             patch_desc: "Already installed? Drop the zip into the client Patchs folder, or use the Updates tab.",
-            hint_patch_paste: "Coming soon",
-            hint_patch_ready: "Coming soon",
+            hint_patch_paste: "Patch not configured.",
+            hint_patch_ready: "Patch 1.0.0 ready.",
             h_install: "1. Install",
             install_p: "Install <strong>BioShock Remastered</strong> (Steam), download the <strong>client</strong>, run <code>BioShock AP.exe</code>, then click <strong>Update mod</strong>.",
             install_hint: "The client copies dinput8.dll next to BioshockHD.exe (Build\\Final). Also copy bioshock.apworld into Archipelago custom_worlds.",
